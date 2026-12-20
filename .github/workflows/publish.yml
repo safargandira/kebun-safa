@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - ".github/workflows/publish.yml"
-      - "kebun-web/**"
+      - "kebun-safa/**"
 
 jobs:
   build-and-deploy:
