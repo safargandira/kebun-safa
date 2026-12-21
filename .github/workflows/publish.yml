@@ -1,12 +1,10 @@
 name: Kebun
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
-    paths:
-      - ".github/workflows/publish.yml"
-      - "kebun-web/**"
 
 jobs:
   build-and-deploy:
@@ -17,10 +15,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Publish to Cloudflare Pages
+      - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_API }}
-          command: pages deploy kebun-web --project-name=kebun-safa
-          wranglerVersion: '4' 
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
