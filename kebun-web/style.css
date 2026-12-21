@@ -123,6 +123,7 @@ body {
 .p7{background:#F7FADB}
 .p8{background:#F3EEF3}
 .p9{background:#DDEBAE}
+.p10{background:#FFEBFC}
 
 /* Sampul */
 .p1 .dots{left:0;top:0;width:100%;height:100%}
@@ -159,6 +160,9 @@ body {
 .p9 .f1{left:0%;top:0%;width:100%;height:37.413%}
 .p9 .f2{left:0%;top:64.802%;width:100%;height:35.198%}
 .p9 .f3{left:0%;top:32.517%;width:58.955%;height:22.96%}
+/* Halaman 10 (Terima Kasih) */
+.p10 .bg{left:0%;top:0%;width:100%;height:100%}
+.p10 .t{left:7.711%;top:41.259%;width:80.597%;height:20.707%}
 
 /* ---------- Kontrol ---------- */
 .controls {
