@@ -16,7 +16,7 @@ Pengguna dapat membalik halaman seperti buku fisik maupun menggunakan navigator.
 
 ### Set Up & Deployment
 * Buat project workers baru.
-* Masukkan API token ke Github Secrets.
+* Masukkan API token dan account ID ke Github Secrets.
 * Push ke branch **main**.
 
 ## Workflows
