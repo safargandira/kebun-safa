@@ -2,9 +2,9 @@
 Web statis katalog bunga dengan _flipbook_ yang di-_deploy_ otomatis Cloudflare melalui Github Actions. Katalog ini berisikan gambar bunga-bunga yang ada di kebun mama.
 Pengguna dapat membalik halaman seperti buku fisik maupun menggunakan navigator.
 
-## Screenshot
-<img src="./assets/images/ss preview.jpeg" alt="SS Preview" width="400" height="500">
-<img src="./assets/images/ss preview 2.jpeg" alt="SS Preview" width="400" height="500">
+## Preview
+<img src="./assets/images/ss preview.jpeg" alt="SS Preview" width="400" height="900">
+<img src="./assets/images/ss preview 2.jpeg" alt="SS Preview" width="400" height="900">
 
 ## Getting Started
 ### Prerequisites
