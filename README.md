@@ -3,7 +3,7 @@ Web statis katalog bunga dengan _flipbook_ yang di-_deploy_ otomatis Cloudflare 
 Pengguna dapat membalik halaman seperti buku fisik maupun menggunakan navigator.
 
 ## Preview
-<img src="./assets/images/ss preview.jpeg" alt="SS Preview" width="400" height="900"> <img src="./assets/images/ss preview 2.jpeg" alt="SS Preview" width="400" height="900">
+<img src="./assets/images/ss preview.jpeg" alt="SS Preview" width="300" height="700"> <img src="./assets/images/ss preview 2.jpeg" alt="SS Preview" width="300" height="700">
 
 ## Getting Started
 ### Prerequisites
