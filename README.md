@@ -3,6 +3,8 @@ Web statis katalog bunga dengan _flipbook_ yang di-_deploy_ otomatis Cloudflare 
 Pengguna dapat membalik halaman seperti buku fisik maupun menggunakan navigator.
 
 ## Screenshot
+![SS Preview](./assets/images/ss preview.jpeg)
+![SS Preview](./assets/images/ss preview 2.jpeg)
 
 ## Getting Started
 ### Prerequisites
@@ -19,5 +21,5 @@ Pengguna dapat membalik halaman seperti buku fisik maupun menggunakan navigator.
 * Push ke branch **main**.
 
 ## Workflows
-
+![Diagram Github Actions](./assets/images/diagram kebun.jpg)
 Workflow aktif secara otomatis saat ada event _push_ ke branch _main_.
