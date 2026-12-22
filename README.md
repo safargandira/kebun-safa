@@ -15,7 +15,7 @@ Pengguna dapat membalik halaman seperti buku fisik maupun menggunakan navigator.
   CMD/CTRL + K -> type: account ID -> copy
 
 ### Set Up & Deployment
-* Buat project workers baru.
+* Buat project workers baru di Cloudflare.
 * Masukkan API token dan account ID ke Github Secrets.
 * Push ke branch **main**.
 
