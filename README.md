@@ -21,4 +21,4 @@ Pengguna dapat membalik halaman seperti buku fisik maupun menggunakan navigator.
 
 ## Workflows
 <img src="./assets/images/diagram kebun.jpg" alt="Diagram Github Actions" width="400">
-Workflow aktif secara otomatis saat ada event _push_ ke branch _main_.
+Workflow aktif secara otomatis saat ada event *push* ke branch *main*.
